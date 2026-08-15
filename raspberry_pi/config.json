@@ -1,0 +1,56 @@
+{
+  "server": {
+    "host": "0.0.0.0",
+    "port": 8000
+  },
+  "serial": {
+    "port": "/dev/ttyUSB0",
+    "baudrate": 115200,
+    "enabled": true
+  },
+  "model": {
+    "active_mode": "hybrid",
+    "classes": ["organik", "plastik", "kertas", "logam_kaca"],
+    "cnn_baseline_path": "raspberry_pi/models/cnn_baseline_int8.tflite",
+    "feature_extractor_path": "raspberry_pi/models/feature_extractor_int8.tflite",
+    "xgb_classifier_path": "raspberry_pi/models/xgb_classifier.json",
+    "img_size": [224, 224],
+    "confidence_threshold": 0.65
+  },
+  "camera": {
+    "device_index": 0,
+    "width": 640,
+    "height": 480,
+    "fps": 10,
+    "flip": false
+  },
+  "servos": {
+    "delay_ms": 3000,
+    "neutral": {
+      "servo_h": 90,
+      "servo_v": 0
+    },
+    "mappings": {
+      "organik": {
+        "servo_h": 0,
+        "servo_v": 90
+      },
+      "plastik": {
+        "servo_h": 60,
+        "servo_v": 90
+      },
+      "kertas": {
+        "servo_h": 120,
+        "servo_v": 90
+      },
+      "logam_kaca": {
+        "servo_h": 180,
+        "servo_v": 90
+      }
+    }
+  },
+  "ultrasonic": {
+    "bin_height_cm": 40.0,
+    "min_distance_cm": 5.0
+  }
+}

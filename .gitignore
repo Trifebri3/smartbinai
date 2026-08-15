@@ -1,0 +1,22 @@
+# Ignore heavy development/benchmark folders and files
+/Model tflite/
+/model smartbin/
+/__MACOSX/
+/hasil_benchmark_raspberry_pi.json
+
+# Python virtual environment and cache
+venv/
+.venv/
+env/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# IDE settings
+.vscode/
+.idea/
