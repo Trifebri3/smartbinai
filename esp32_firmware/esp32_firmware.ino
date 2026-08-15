@@ -46,7 +46,7 @@ unsigned long lastSensorReadTime = 0;
 const unsigned long sensorInterval = 2000; // Kirim kapasitas setiap 2 detik
 
 // Posisi Netral Servo
-const int NEUTRAL_H = 90;
+const int NEUTRAL_H = 0;
 const int NEUTRAL_V = 0;
 
 // Buffer penampung karakter serial masuk
