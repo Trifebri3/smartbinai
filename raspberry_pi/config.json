@@ -27,20 +27,20 @@
   "servos": {
     "delay_ms": 3000,
     "neutral": {
-      "servo_h": 90,
+      "servo_h": 0,
       "servo_v": 0
     },
     "mappings": {
       "organik": {
-        "servo_h": 0,
+        "servo_h": 45,
         "servo_v": 90
       },
       "plastik": {
-        "servo_h": 60,
+        "servo_h": 90,
         "servo_v": 90
       },
       "kertas": {
-        "servo_h": 120,
+        "servo_h": 135,
         "servo_v": 90
       },
       "logam_kaca": {
